@@ -6,7 +6,7 @@ title: "AI Adoption Plan: Client Intake Agent"
 
 # AI Adoption Plan: A Governed Client Intake Agent for Sibley Governance Group
 
-**Status:** Capstone, December 2026
+**Status:** Completed, December 2026 ([verify certificate](https://www.credential.net/633e87ed-fffd-4584-a87e-1aecac490a66))
 **Program:** MIT Professional Education, Applied Agentic AI for Organizational Transformation, Capstone Assignment 8.1
 **Role:** Author, writing as principal of Sibley Governance Group
 **Frameworks used:** NIST Cybersecurity Framework, NIST AI RMF and Generative AI Profile (AI 600-1), GDPR, CCPA, HIPAA applicability, ADKAR change model
@@ -39,8 +39,15 @@ I recommended a bounded pilot of a **Client Intake and Evidence Coordinator**, a
 - **Five KPIs** covering preparation time, evidence accuracy (≥95%), cost per intake, timely escalation (100%) and client isolation failures (0%).
 - **Hard stop rules:** any confidentiality failure suspends the pilot, and speed or savings can't offset quality or confidentiality failures.
 
-## 5. What this shows about me
+## 5. Instructor feedback
+*Summarized in my own words.* My instructor described the plan as an outstanding example of disciplined, evidence-based AI adoption for an emerging consultancy. The feedback highlighted three strengths:
+
+- **Economic rigor.** The cost analysis tests transaction volume, review effort and operating costs, treating AI as something that must justify its cost rather than assuming it saves money.
+- **Governance design.** The plan separates restrictions on model training from data retention, enforces client isolation outside the model, and sets measurable conditions for expansion.
+- **Knowing when not to scale.** Keeping the manual process when the evidence doesn't support automation was recognized as a mark of strategic maturity.
+
+## 6. What this shows about me
 This plan brings together everything an AI governance leader has to weigh at once: business value, cost, security, regulation, people and measurement. It reflects how I work: make the business case honestly, build the controls before the scale, and keep accountable humans in charge of every decision that matters.
 
 ---
-*Last updated: December 2026*
+*Last updated: December 22, 2026*
